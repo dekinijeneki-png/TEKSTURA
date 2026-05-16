@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Anonimni hroničari vremena — Tekstura</title>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --bg: #1a1a1a;
+    --bg2: #222222;
+    --text: #c8c0b4;
+    --text-dim: #7a7268;
+    --accent: #c8c0b4;
+    --border: #333;
+    --font-display: 'Cormorant Garamond', serif;
+    --font-body: 'EB Garamond', serif;
+  }
+
+  html { background: var(--bg); }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 1.85;
+    min-height: 100vh;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    gap: 1.4rem;
+    padding: 1.2rem 2rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-burger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    opacity: 0.7;
+  }
+  .nav-burger span {
+    display: block;
+    width: 22px;
+    height: 1px;
+    background: var(--text);
+  }
+
+  .nav-logo {
+    font-family: var(--font-display);
+    font-size: 0.85rem;
+    font-weight: 300;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--text);
+    text-decoration: none;
+  }
+
+  /* MAIN */
+  main {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 7rem 2rem 6rem;
+  }
+
+  /* RUBRIKA */
+  .rubrika {
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .rubrika::before {
+    content: '';
+    display: inline-block;
+    width: 30px;
+    height: 1px;
+    background: var(--text-dim);
+  }
+
+  /* NASLOV */
+  h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 5vw, 2.8rem);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.2;
+    color: var(--text);
+    margin-bottom: 0.6rem;
+    letter-spacing: 0.01em;
+  }
+
+  /* AUTOR */
+  .autor {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-bottom: 3rem;
+    padding-bottom: 2.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  /* TEKST */
+  .tekst p {
+    margin-bottom: 1.6rem;
+    color: var(--text);
+    font-size: 1.05rem;
+    text-align: justify;
+    hyphens: auto;
+  }
+
+  .tekst p:first-child::first-letter {
+    font-family: var(--font-display);
+    font-size: 3.8em;
+    font-weight: 300;
+    float: left;
+    line-height: 0.82;
+    margin: 0.08em 0.12em 0 0;
+    color: var(--text);
+  }
+
+  /* SEPARATOR */
+  .sep {
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 1.1rem;
+    letter-spacing: 0.4em;
+    margin: 3rem 0;
+    opacity: 0.5;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 2rem;
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: 0.72rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-burger">
+    <span></span><span></span><span></span>
+  </div>
+  <a class="nav-logo" href="#">Tekstura</a>
+</nav>
+
+<main>
+  <div class="rubrika">Kritika</div>
+
+  <h1>Anonimni hroničari vremena</h1>
+  <div class="autor">Predrag Palavestra</div>
+
+  <div class="tekst">
+    <p>Postoje pisci koje književna istorija otkriva sa zakašnjenjem, ne zato što nisu bili tu, nego zato što su birali da budu negde drugde — u učionici, na bini, u svakodnevici koja ne ostavlja mnogo prostora za poziranje. Deki Nijeneki pripada toj vrsti: autor koji je stigao u literaturu bez najave, bez mentora i bez institucionalnog zaleđa, noseći sa sobom trideset godina iskustva u srpskom školskom sistemu i muzici — iskustva koja su, kako se ispostavlja, bila jedina priprema koja mu je bila potrebna.</p>
+
+    <p>Njegova prva zbirka, <em>Pod ožiljcima vremena</em>, bila je dokument jednog unutrašnjeg života: introspektivna, ponekad melanholična, ali već tada obeležena prepoznatljivim autorskim rukopisom — rimovanim strofama koje ne idu putem najmanjeg otpora, i naslovima u kojima je igra reči bila ne stilska figura nego način mišljenja. Zbirka je prošla bez kritičke pratnje kakvu je zaslužila, što nije neobično u vremenu kada se digitalno izdavaštvo još uvek posmatra sa rezervom koja više govori o posmatračima nego o knjigama.</p>
+
+    <div class="sep">⸻</div>
+
+    <p><em>Anoreksija duha</em>, druga zbirka, menja diskurs. Ne napušta unutrašnji život — on ostaje u prvom poglavlju, kao neophodan uvod, kao čovekov lični dug pre nego što priđe javnoj blagajni — ali ga prevazilazi. Satiričko poglavlje i poglavlje posvećeno obrazovanju donose ono što prva zbirka nije imala: društveni angažman zasnovan na neposrednom iskustvu, a ne na ideološkoj poziciji. Nijeneki ne piše o školi kao kritičar koji je posmatra spolja; on piše kao čovek koji je u njoj proveo radni vek i koji, upravo zato, nema iluzija.</p>
+
+    <p>Između dve zbirke vidljiv je put koji nije put stilskog eksperimenta nego put produbljivanja. Autor koji je u prvoj knjizi tražio formu u drugoj tu formu koristi — sigurno, bez lutanja. Parenteze i kose crte u naslovima, koje su u <em>Pod ožiljcima vremena</em> delovale kao karakteristična maniristička crta, u <em>Anoreksiji duha</em> postaju sistem: semantički instrument kojim se jedna reč otvara u drugu, kojim jezik postaje oruđe a ne samo sredstvo.</p>
+
+    <div class="sep">⸻</div>
+
+    <p>Nijeneki je, uz sve to, ilustrator sopstvenih knjiga i muzičar koji tekstove piše i izvodi. U srpskoj književnoj kulturi takva višestrukost nekad biva povod za sumnju u ozbiljnost bilo kojeg od tih registara. Ovde bi takva sumnja bila neosnovana: svaki od tih glasova — pesnik, ilustrator, muzičar, pedagog — hrani ostale, i zbirke su bolji dokument tog preplitanja nego što bi to bila bilo kakva autorska izjava.</p>
+
+    <p>Ostaje pitanje koje svaka ozbiljna pojava u samizdatu, posebno elektronskom, nosi sa sobom: hoće li ove knjige naći čitaoce koji ih zaslužuju? Na to pitanje književna istorija odgovara retko unapred. Ali beleži.</p>
+  </div>
+</main>
+
+<footer>
+  Tekstura &nbsp;·&nbsp; književnost &nbsp;·&nbsp; kultura &nbsp;·&nbsp; kritika
+</footer>
+
+</body>
+</html>
